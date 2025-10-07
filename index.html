@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel ="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="styleshhet"> 
+    <link rel="stylesheet" href="figurecaptions.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script src="http://cdnjs.cloudflare.com/ajax/libs/gsap/latest/TweenMax.min.js"></script>
+
+
+<script src="figurecaptions.js">
+
+/***********************************************
+* Image Figure Caption effects- (c) Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* Please keep this notice intact
+* Visit Dynamic Drive at http://www.dynamicdrive.com/ for this script and 100s more
+***********************************************/
+
+</script>
+
+<script>
+
+$(function(){ // on DOM load
+	$('#eg1').addCaption({ // very long caption
+		caption: '<p>An awesome picture caption!</p><p>An awesome picture caption!</p><p>An awesome picture caption!</p><p>An awesome picture caption!</p><p>An awesome picture caption!</p>'
+	})
+
+	$('#eg2').addCaption({ // dynamic caption
+		fx: 'zoomin',
+		caption: 'An awesome picture caption!'
+	})
+
+	$('#eg3').addCaption({
+		fx: 'dualpanels',
+		caption: 'An awesome picture caption!'
+	})
+
+	$('#eg4').addCaption({ // caption from container's "title" attribute
+		fx: 'dualpanels2',
+		caption: 'title'
+	})
+
+	$('#eg5').addCaption({
+		fx: 'pushup',
+		caption: 'title'
+	})
+
+	$('#eg6').addCaption({ // caption from figure element's figcaption element
+		fx: 'flipopen'
+	})
+
+	$('#eg7').addCaption({
+		fx: 'flipreveal'
+	})
+
+})
+
+</script>
+    <!-- Bootstrap CSS Link -->
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" 
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous"> -->
+</head>
+
+<body>
+    <header>
+        <nav>
+            <img src="image/ks_logo.png" alt ="ks_logo">
+            <ul>
+                <li><a href="#" class="active">About</a></li>
+                <li><a href="#projects-loc">Projects</a></li>
+                <li><a href="#contact-loc">Contact</a></li>
+                <li><a href="login/login.html">Login</a></li>
+            </ul>
+            <div class="search">
+            <input type="text" placeholder="search">
+            <i class"ri-search-line"></i>
+            </div>
+        </nav>
+        <div class="landing">
+            <div class="intro"><table>
+                <tr>
+                    <td>
+                        <h3> I am <span>Krushna Sondkar</span><br>BCA Student of final year<br>Web Developer</h3>
+                        <button>Contact Me</button><br>   
+                    </td><td>
+                        <img src ="image/krush.png" float="right" height="600px" width="850px" alt ="">
+                    </td>
+                </tr>
+                </table>
+            </div>
+            <div class="socials">
+                <div class="line"></div>
+                <i class="fa-brands fa-square-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <a href="https://wa.link/gklpuv"><i class="fa-brands fa-whatsapp"></i></a>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-x-twitter"></i>                                                                                                                                                                                                                                                                                "
+            </div>
+        </div>
+    </header>
+   <br> 
+   <br>
+   <br>
+   <br>
+   <br>
+   <br>
+   <br>
+   <br>
+    <section class="about">
+        <h1>About</h1>
+        <div class="description">
+            <div class="line"></div>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. <span> quis et cupididate</span> nisi libero ex debitis enim iusto deleniti voluptate? Quaerat, architecto magnam fuga blandititis aliquam debititis impedit maxime obcaecati qui, consectetur ad sequi, ullam eius? Dolores quispams aperiam earum similique totam, perspective incident ocuur n the market whren an order vamr into the market or the ordered food was delayed then it got free of cost to the customers if oreder came in the time then customer wiill have to pay for it the actual  costwhen a customer will order the food from the online applicatipon then theyb will bave to pay the delivery c</p>
+            </div>
+        </section>
+        <section class="Skills">
+            <h1>My Skills</h1>
+            <div class="cards">
+                <div class="skill-card">
+                    <img src="python.svg" alt="">
+                    <h2>Python</h2>
+                 </div> 
+                <div class="skill-card">
+                    <img src="amazon-web-services.svg" alt ="">
+                    <h2>AWS</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="css.svg" alt="">
+                    <h2>CSS</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="django.svg" alt ="">
+                    <h2>Django</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="flask.svg" alt ="">
+                    <h2>Flask</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="flutter.svg" alt="">
+                    <h2>Flutter</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="git.svg" alt="">
+                    <h2>Git</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="html.svg" alt="">
+                    <h2>HTML</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="js.svg" alt="">
+                    <h2>Javascript</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="linux-96.png" alt="">
+                    <h2>Linux</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="mongodb.svg" alt="">
+                    <h2>MongoDB</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="mysql.svg" alt="">
+                    <h2>MySql</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="nodejs.svg" alt="">
+                    <h2>NodeJS</h2>
+                </div>
+                <div class="skill-card">
+                    <img src="react.svg" alt="">
+                    <h2>ReactJs</h2>
+                </div>
+            </div>
+        </section>
+        <br>
+        <section class="portfolio" id="projects-loc">
+            <h1>Projects</h1>
+            <div class="portfolio-cards">
+                <div class="portfolio-card">
+                    <figure id="eg6">
+                        <img src="image/img1.jpg" alt="Gym management project">	
+                        <figcaption>We have developed a GYM management project for LEO fitness club in Shegaon in which new members will be added using the gym mnagement project and fees detailes will be also shown in this project <a href="http://www.dynamicdrive.com">See the project</a></figcaption>
+                    </figure>
+            </div>
+            <div class="portfolio-card">
+                <!-- <img src="image/img2.png" alt=""> -->
+                <!-- <div class="overlay"> -->
+                    <!-- <h3>Facebook Scrapper</h3> -->
+                    <!-- <p>he is a boy who can play the cricket in the ground</p> -->
+                    <!-- <button>See More -></button> -->
+                <!-- </div> -->
+                <img id="eg4" src="image/img2.png" title="Certainly! Office automation refers to the use of computer software and hardware to create, store, manipulate, and relay office information needed for accomplishing basic tasks and goals. These projects aim to streamline processes, increase efficiency, and reduce manual effort in various office functions. Here's some basic information you might need to consider when starting an office automation project:" />
+            </div>
+            <div class="portfolio-card">
+                <!-- <img src="image/img3.jpg" alt=""> -->
+                <!-- <div class="overlay"> -->
+                    <!-- <h3>Google Scrapper</h3> -->
+                    <!-- <p>he is a boy who can play the cricket in the ground</p> -->
+                    <!-- <button>See More -></button> -->
+                <!-- </div> -->
+                <img id="eg5" src="image/img3.jpg" title="Creating a Netflix clone project involves replicating some of the fundamental features and functionalities of the popular streaming platform. Here's some basic information you might consider for such a project:"/>
+            </div>
+            <div class="portfolio-card">
+                <!-- <img src="image/img4.jpg" alt=""> -->
+                <!-- <div class="overlay"> -->
+                    <!-- <h3>Twitter Scrapper</h3> -->
+                    <!-- <p>he is a boy who can play the cricket in the ground</p> -->
+                    <!-- <button>See More -></button> -->
+                <!-- </div> -->
+                <img id="eg3" src="image/img4.jpg" title="The project is designed for developing the medical store management system whose purpose is to reduce the complexities of record keeping and documentation in the inventory management, payments and list of suppliers. This work discusses the scope, objective and aim of the project along with the analysis of the risks and constraints in the project. The entire project plan is also discussed in this work with the Gantt chart and WBS diagram. The staffing required for completing is project is also mentioned in this work. The estimated cost has also been provided in this report." />
+            </div>
+            <div class="portfolio-card">
+                <img id="eg1" src="image/img5.png" title="An awesome picture caption!" /> 
+            </div>
+            <div class="portfolio-card">
+                <img id="eg2" src="image/img6.jpg" title="An awesome picture caption!" />
+                
+            </div>
+        </div>
+        <br>
+        <button>View More</button>
+        </section>
+        <section class="experience">
+            <div class="darker-div"></div>
+            <h1>Experience</h1>
+            <div class="lighter-div">
+                <div class="exp">
+                    <h2>Senior Python developer</h2>
+                    <div class="exp-desc">
+                        <h3>Scottech, Toledo</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam quis et cupididate nisi libero ex debitis enim iusto deleniti voluptate? Quaerat, architecto magnam fuga blandititis aliquam debititis impedit maxime obcaecati qui, consectetur ad sequi, ullam eius? Dolores quispams aperiam earum similique totam, perspective incident ocuur n the market whren an order vamr into the market or the ordered food was delayed then it got free of cost to the customers if oreder came in the time then customer wiill have to pay for it the actual  costwhen a customer will order the food from the online applicatipon then theyb will bave to pay the delivery c</p>
+                    </div>
+                </div>
+                <div class="exp">
+                    <h2>Senior Python developer</h2>
+                    <div class="exp-desc">
+                        <h3>Scottech, Toledo</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam quis et cupididate nisi libero ex debitis enim iusto deleniti voluptate? Quaerat, architecto magnam fuga blandititis aliquam debititis impedit maxime obcaecati qui, consectetur ad sequi, ullam eius? Dolores quispams aperiam earum similique totam, perspective incident ocuur n the market whren an order vamr into the market or the ordered food was delayed then it got free of cost to the customers if oreder came in the time then customer wiill have to pay for it the actual  costwhen a customer will order the food from the online applicatipon then theyb will bave to pay the delivery c</p>
+                    </div>
+                </div>
+            </div>
+         </div>
+        </section>
+        <section class="contact-me" id="contact-loc">
+            <h1>Contact-Me</h1>
+            <div class="contact">
+                <div class="contact-card">
+                    <i class="ri-message-3-line"></i>
+                    <p>Message me on www.Krush_Web_developer.com</p>
+                </div>
+                <div class="contact-card">
+                    <i class="ri-phone-line"></i>
+                    <p>Call me on +91797241835</p>
+                </div>
+                <div class="contact-card">
+                    <i class="ri-map-pin-3-line"></i>
+                    <p>Shegaon Maharashtra,India</p>
+                </div>
+            </div>
+        </section>
+        <script src="script.js"></script>
+        <!-- Bootstrap JavaScpript Link -->
+        <!-- <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"  -->
+        <!-- integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script> -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"  -->
+<!-- integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script> -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"  -->
+<!-- integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script> -->
+        </body>
+
+</html>
